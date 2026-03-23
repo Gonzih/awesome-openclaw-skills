@@ -1,0 +1,15 @@
+{
+  "name": "@gonzih/skills-ux",
+  "version": "1.0.0",
+  "description": "UX design skills for Claude Code",
+  "keywords": ["claude-code", "skills", "ux", "design", "research"],
+  "homepage": "https://github.com/gonzih/skills-ux",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gonzih/skills-ux.git"
+  },
+  "license": "MIT",
+  "files": [
+    "skills/"
+  ]
+}
