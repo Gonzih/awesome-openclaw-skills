@@ -85,6 +85,7 @@ Priority: Workspace > Local > Bundled
 - [PDF & Documents](#pdf--documents) (12)
 - [Self-Hosted & Automation](#self-hosted--automation) (11)
 - [Security & Passwords](#security--passwords) (6)
+- [Legal & Immigration](#legal--immigration) (4)
 
 <br/>
 
@@ -932,6 +933,13 @@ Priority: Workspace > Local > Bundled
 - [security-skills](https://github.com/openclaw/skills/tree/main/skills/chandrasekar-r) - Security audit and real-time monitoring for Clawdbot deployments.
 - [security-suite](https://github.com/openclaw/skills/tree/main/skills/gtrusler/clawdbot-security-suite/SKILL.md) - Advanced security validation: pattern detection, command sanitization.
 - [bitwarden-vault](https://github.com/openclaw/skills/tree/main/skills/startupbros/bitwarden-vault/SKILL.md) - Bitwarden CLI setup, authentication, and secret reading.
+
+</details>
+
+<details>
+<summary><h3 style="display:inline">Legal & Immigration</h3></summary>
+
+- [skills-immigration](https://github.com/gonzih/skills-immigration) — 4 immigration law skills: case summaries, client status letters, RFE responses, and visa category analysis briefs. `npm install -g @gonzih/skills-immigration`
 
 </details>
 
